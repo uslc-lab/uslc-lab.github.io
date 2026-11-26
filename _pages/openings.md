@@ -12,7 +12,7 @@ permalink: /openings
 **At the moment, we have the following positions open:**
 * **Deadline December 16, 2026:** 1 PhD position for a [MSCA Doctoral Student in Automatic Control with a Focus on Secure Control Systems under Uncertainty](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=993679)
 
-* **Deadline December 17, 2026:** 1 Postdoc position [in Automatic Control focusing on Secure and Resilient Control Systems](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=993679)
+* **Deadline December 17, 2026:** 1 Postdoc position [in Automatic Control focusing on Secure and Resilient Control Systems](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=992844)
 
 * **Deadline December 17, 2026:** 1 Postdoc position [in Secure and Resilient Optimization and Machine Learning](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=992854))
 
