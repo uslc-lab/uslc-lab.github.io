@@ -10,7 +10,12 @@ permalink: /openings
 [//]: # (At the moment, we do not have any open positions.)
 
 **At the moment, we have the following positions open:**
-* **Deadline April 29, 2026:** 1 PhD position for a [MSCA Doctoral Student in the SecReSy4You Network on Critical Cyber-Physical Systems Security and Resilience, with a Focus on Secure Control Systems under Uncertainty](https://uu.varbi.com/en/what:job/jobID:917304/)
+* **Deadline December 16, 2026:** 1 PhD position for a [MSCA Doctoral Student in Automatic Control with a Focus on Secure Control Systems under Uncertainty](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=993679)
+
+* **Deadline December 17, 2026:** 1 Postdoc position [in Automatic Control focusing on Secure and Resilient Control Systems](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=993679)
+
+* **Deadline December 17, 2026:** 1 Postdoc position [in Secure and Resilient Optimization and Machine Learning](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=992854))
+
 
 
 [//]: # (Our vision is to develop methodologies for designing intelligent autonomous decision-making systems that are secure and resilient against malicious adversaries.)
@@ -46,7 +51,7 @@ Other types of PhD and Postdoc positions may also be possible, for instance thro
 ### Master and Bachelor projects for Uppsala University students
 If you are a Master or Bachelor student at Uppsala University looking for a degree project, contact me (or any group member) per email or drop by my office.
 
-At the moment, we have several proposals for MSc thesis projects at our group, candidates are interviewed continuously **until early December 2023**. See [the list and details](https://tinyurl.com/MSc-SysCon-GD) for how to apply!
+At the moment, we have proposals for MSc thesis projects at our group, candidates are interviewed continuously **until early December**. See [the list and details](https://tinyurl.com/MSc-SysCon-GD) for how to apply!
 
 ### Master students from elsewhere
 If you are interested in pursuing a Master degree at Uppsala University, see [the University's website](https://www.uu.se/en/admissions/master/). We may take external master students for a degree project or a short stay on their own funding, if we get exceptional applicants (this usually means very good grades and a personal recommendation).

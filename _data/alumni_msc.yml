@@ -6,6 +6,12 @@
 
 # - name: Oscar Larsson, Spring 2022 - "Topic".
 
+- name: Teame Hailu Gebru
+  info: Master student, Spring 2026 - ["GramFL - Communication-Efficient Byzantine-Robust FederatedLearning via Gram-Matrix Client Weighting"](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-592039)
+
+- name: Laheeq Syed
+  info: Master student, Spring 2026 - ["Robust Federated Fine-Tuning of Large Language Models with Low-Rank Adaptation"](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-598619)
+
 - name: Sam Farkhooi,
   info: Master student, Spring 2025 - "Optimization-based real-time control of an inverted pendulum"
 

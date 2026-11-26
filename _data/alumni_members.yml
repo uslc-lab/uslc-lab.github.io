@@ -1,3 +1,21 @@
+
+- name: Ruslan Seifullaev
+  photo: ruslan.jpg
+  position: Postdoc
+  duration: 2023 - 2026
+  ORCID: 0000-0002-0844-2730
+  info_current:
+  website: 
+
+- name: Jingwei Dong
+  photo: jingwei.jpg
+  position: Postdoc
+  duration: 2024 - 2026
+  ORCID: 0000-0002-5975-5155
+  info_current: Postdoc at KTH from 2026
+  website: hhttps://sites.google.com/view/jingweidong/home
+
+
 - name: Alain Govaert
   photo: Alain.jpg
   position: Postdoc
