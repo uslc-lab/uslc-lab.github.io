@@ -37,3 +37,14 @@ $black-color: #000000 !default;
 
 $code-bg-color-light:     rgba($purple-color, 0.05);
 $code-bg-color-dark:      #2c3237 !default;
+
+// Site component colours (Phase B, 2026-12-31).
+// Named literals for colours that were previously hard-coded in the site
+// stylesheets and page markup. Each value is the exact current colour, so
+// centralising them here is a zero-visual-change refactor.
+
+$shadow-grey:     #888888; // box-shadow on #gridid/#grid2id/#homeid images
+$btn-abstract-bg: #03888a; // .btn-abstract background (teal)
+$btn-video-bg:    #0000CD; // .btn-video background (blue)
+$team-btn-bg:     #4CAF50; // team-page "Personal Website" button background
+$team-btn-border: #555555; // team-page button border (.black)

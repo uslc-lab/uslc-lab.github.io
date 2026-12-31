@@ -6,19 +6,31 @@
  * vendor refresh would silently delete them. They live here instead so the
  * vendored Bootstrap stays byte-identical to upstream.
  *
- * Moved verbatim from the vendored files on 2026-12-31 (class-usage audit,
- * reviews/2026-12-31-class-usage.md F3/F8). The only behavioural change in
- * that move: `.well-abs` (used by the projects/allprojects/research pages but
- * defined nowhere) is now an alias of `.well-abstract`.
+ * Phase A (2026-12-31): moved verbatim from the vendored files; `.well-abs`
+ * added as an alias of `.well-abstract` (audit F3/F8).
+ * Phase B (2026-12-31): the seven near-duplicate `.btn-*` rules collapsed onto
+ * two mixins (they split into two chrome families — bordered+hover vs
+ * borderless — audit F1); the two well cards share a `site-well` mixin and
+ * their dead nested `blockquote` rules were removed (F2); the team page's
+ * `.button`/`.black` rules moved out of the page-local <style> block so their
+ * colours live with the palette (_variables.scss). Compiled CSS for the
+ * buttons and wells is unchanged apart from the dead-rule removals.
  ******************************************************************************/
+
+@use "variables" as *;
 
 @import "bootstrap/variables";
 @import "bootstrap/mixins";
 
-// ------ custom-made for publications (used by _layouts/bib.html and the
+// ------ publication/project buttons (used by _layouts/bib.html and the
 // projects/allprojects/research pages)
+//
+// The seven `.btn-*` classes split into two chrome families; within each
+// family only the background colour differs. Colours come from the palette
+// (_variables.scss) or Bootstrap's semantic `$btn-*-bg` variables.
 
-.btn-abstract {
+// Bordered family: 1px text-coloured border, roomy padding, hover recolor.
+@mixin site-btn-bordered($bg) {
   display: inline-block;
   border: 1px solid var(--global-text-color);
   padding-left: 1rem;
@@ -27,20 +39,19 @@
   padding-bottom: 0.25rem;
   color: $gray-lighter;
   &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
-          }
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+  }
 
   margin-bottom: 0; // For input.btn
   font-weight: bold;
-  // font-weight: $btn-font-weight;
   text-align: center;
   vertical-align: middle;
   touch-action: manipulation;
   cursor: pointer;
   background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
   white-space: nowrap;
-  background-color: #03888a;
+  background-color: $bg;
   @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
   @include user-select(none);
 
@@ -53,84 +64,11 @@
   }
 }
 
-
-.btn-papers {
-  display: inline-block;
-  border: 1px solid var(--global-text-color);
-  padding-left: 1rem;
-  padding-right: 1rem;
-  padding-top: 0.25rem;
-  padding-bottom: 0.25rem;
-  color: $gray-lighter;
-  &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
-          }
-
-  margin-bottom: 0; // For input.btn
-  font-weight: bold;
-  // font-weight: $btn-font-weight;
-  text-align: center;
-  vertical-align: middle;
-  touch-action: manipulation;
-  cursor: pointer;
-  background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
-  white-space: nowrap;
-  background-color: $btn-success-bg;
-  @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
-  @include user-select(none);
-
-  &.disabled,
-  &[disabled],
-  fieldset[disabled] & {
-    cursor: $cursor-disabled;
-    @include opacity(.65);
-    @include box-shadow(none);
-  }
-}
-
-
-
-.btn-video {
-  display: inline-block;
-  border: 1px solid var(--global-text-color);
-  padding-left: 1rem;
-  padding-right: 1rem;
-  padding-top: 0.25rem;
-  padding-bottom: 0.25rem;
-  color: $gray-lighter;
-  &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
-          }
-
-  margin-bottom: 0; // For input.btn
-  font-weight: bold;
-  // font-weight: $btn-font-weight;
-  text-align: center;
-  vertical-align: middle;
-  touch-action: manipulation;
-  cursor: pointer;
-  background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
-  white-space: nowrap;
-  background-color: #0000CD;
-  @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
-  @include user-select(none);
-
-  &.disabled,
-  &[disabled],
-  fieldset[disabled] & {
-    cursor: $cursor-disabled;
-    @include opacity(.65);
-    @include box-shadow(none);
-  }
-}
-
-.btn-pdf {
+// Borderless family: transparent border, no hover state.
+@mixin site-btn-plain($bg) {
   display: inline-block;
   margin-bottom: 0; // For input.btn
   font-weight: bold;
-  // font-weight: $btn-font-weight;
   text-align: center;
   vertical-align: middle;
   touch-action: manipulation;
@@ -139,7 +77,7 @@
   border: 0px solid transparent;
   white-space: nowrap;
   color: $gray-lighter;
-  background-color: $btn-warning-bg;
+  background-color: $bg;
   @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
   @include user-select(none);
 
@@ -152,126 +90,68 @@
   }
 }
 
-
-.btn-arxiv {
-  display: inline-block;
-  margin-bottom: 0; // For input.btn
-  font-weight: bold;
-  // font-weight: $btn-font-weight;
-  text-align: center;
-  vertical-align: middle;
-  touch-action: manipulation;
-  cursor: pointer;
-  background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
-  border: 0px solid transparent;
-  white-space: nowrap;
-  color: $gray-lighter;
-  background-color: $btn-info-bg;
-  @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
-  @include user-select(none);
-
-  &.disabled,
-  &[disabled],
-  fieldset[disabled] & {
-    cursor: $cursor-disabled;
-    @include opacity(.65);
-    @include box-shadow(none);
-  }
-}
-
-.btn-doi {
-  display: inline-block;
-  margin-bottom: 0; // For input.btn
-  font-weight: bold;
-  // font-weight: $btn-font-weight;
-  text-align: center;
-  vertical-align: middle;
-  touch-action: manipulation;
-  cursor: pointer;
-  background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
-  border: 0px solid transparent;
-  white-space: nowrap;
-  color: $gray-lighter;
-  background-color: $btn-danger-bg;
-  @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
-  @include user-select(none);
-
-  &.disabled,
-  &[disabled],
-  fieldset[disabled] & {
-    cursor: $cursor-disabled;
-    @include opacity(.65);
-    @include box-shadow(none);
-  }
-}
-
-.btn-bib {
-  display: inline-block;
-  margin-bottom: 0; // For input.btn
-  font-weight: bold;
-  // font-weight: $btn-font-weight;
-  text-align: center;
-  vertical-align: middle;
-  touch-action: manipulation;
-  cursor: pointer;
-  background-image: none; // Reset unusual Firefox-on-Android default style; see https://github.com/necolas/normalize.css/issues/214
-  border: 0px solid transparent;
-  white-space: nowrap;
-  color: $gray-lighter;
-  background-color: $btn-success-bg;
-  @include button-size($padding-base-vertical*0.3, $padding-base-horizontal, $font-size-small, $line-height-base, $btn-border-radius-base);
-  @include user-select(none);
-
-  &.disabled,
-  &[disabled],
-  fieldset[disabled] & {
-    cursor: $cursor-disabled;
-    @include opacity(.65);
-    @include box-shadow(none);
-  }
-}
+.btn-abstract { @include site-btn-bordered($btn-abstract-bg); }
+.btn-papers   { @include site-btn-bordered($btn-success-bg); }
+.btn-video    { @include site-btn-bordered($btn-video-bg); }
+.btn-pdf      { @include site-btn-plain($btn-warning-bg); }
+.btn-arxiv    { @include site-btn-plain($btn-info-bg); }
+.btn-doi      { @include site-btn-plain($btn-danger-bg); }
+.btn-bib      { @include site-btn-plain($btn-success-bg); }
 
 // ------ publication/abstract cards
 // `.well-abs` is the alias used by the projects/allprojects/research pages
-// for the same card as `.well-abstract`; it was used in markup but defined
-// nowhere (audit F8). Kept as a selector alias until the card classes are
-// consolidated (audit F2, owner decision).
+// for the same card as `.well-abstract`. The two cards share everything but
+// their spacing, radius and (for the compact bib card) font size. The dead
+// nested `blockquote` rules that both used to carry were removed: the entire
+// rendered site contains no <blockquote> (audit F2).
+
+@mixin site-well($pad-top, $pad-bottom, $radius, $margin-top, $font-size: null) {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: $pad-top;
+  padding-bottom: $pad-bottom;
+  border-radius: $radius;
+  min-height: 1px;
+  margin-top: $margin-top;
+  @if $font-size {
+    font-size: $font-size;
+  }
+  background-color: $gray-lighter;
+  border: 2px solid $well-border;
+  @include box-shadow(inset 0 1px 1px rgba(0,0,0,.05));
+}
 
 .well-abstract,
 .well-abs {
-  padding-left: 20px;
-  padding-right: 20px;
-  padding-top: 12px;
-  padding-bottom: 4px;
-  border-radius: 7px;
-  min-height: 1px;
-  // margin-bottom: 10px;
-  margin-top: 15px;
-  background-color: $gray-lighter;
-  border: 2px solid $well-border;
-  @include box-shadow(inset 0 1px 1px rgba(0,0,0,.05));
-  blockquote {
-    border-color: #ddd;
-    border-color: rgba(0,0,0,.15);
-  }
+  @include site-well(12px, 4px, 7px, 15px);
 }
 
-
 .well-bib {
-  padding-left: 20px;
-  padding-right: 20px;
-  padding-top: 6px;
-  padding-bottom: 2px;
-  border-radius: 3px;
-  min-height: 1px;
-  // margin-bottom: 10px;
-  margin-top: 4px;
-  font-size: ($font-size-base - 5);
-  background-color: $gray-lighter;
-  border: 2px solid $well-border;
-  @include box-shadow(inset 0 1px 1px rgba(0,0,0,.05));
-  blockquote {
-    border-color: #ddd;
-    border-color: rgba(0,0,0,.15);
-  }
+  @include site-well(6px, 2px, 3px, 4px, ($font-size-base - 5));
+}
+
+// ------ team page "Personal Website" buttons (_pages/team.md)
+// Moved out of the page-local <style> block so the colours live with the
+// palette. Only the team page uses these classes.
+
+.button {
+  clear: left;
+  background-color: $team-btn-bg;
+  border: none;
+  color: white;
+  padding: 4px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 4px 2px;
+  -webkit-transition-duration: 0.4s;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.black {
+  background-color: white;
+  color: black;
+  border: 2px solid $team-btn-border;
 }

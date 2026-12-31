@@ -47,9 +47,9 @@ Have a look at a popular science video about our research on developing secure c
   <h3><pubtit>{{ theme-item.title }}</pubtit></h3>
   <p>{{ theme-item.description }}</p>
   <p>Team members: <em>{{ theme-item.authors }}</em></p>
-  <p class="text-danger"><strong> {{ theme-item.news1 }}</strong></p>
+  {% if theme-item.news1 %}<p class="text-danger"><strong> {{ theme-item.news1 }}</strong></p>{% endif %}
   <p> {{ theme-item.news2 }}</p>
-  <a data-toggle="collapse" href="#{{theme-item.key}}-bib"  class="btn-bib" style="text-decoration:none; color:#ebebeb;" role="button" aria-expanded="false">Selected papers</a>
+  <a data-toggle="collapse" href="#{{theme-item.key}}-bib"  class="btn-bib" role="button" aria-expanded="false">Selected papers</a>
 <div class="collapse" id="{{theme-item.key}}-bib"><div class="well-abs"><div class="publications">
 {%- for y in page.tags %}
 {%- if y == theme-item.tag -%}
@@ -68,9 +68,9 @@ Have a look at a popular science video about our research on developing secure c
   <h3><pubtit>{{ theme-item.title }}</pubtit></h3>
   {{ theme-item.description }}
   <p>Team members: <em>{{ theme-item.authors }}</em></p>
-  <p class="text-danger"><strong> {{ theme-item.news1 }}</strong></p>
+  {% if theme-item.news1 %}<p class="text-danger"><strong> {{ theme-item.news1 }}</strong></p>{% endif %}
   <p> {{ theme-item.news2 }}</p>
-  <a data-toggle="collapse" href="#{{theme-item.key}}-bib"  class="btn-bib" style="text-decoration:none; color:#ebebeb;" role="button" aria-expanded="false">Selected papers</a>
+  <a data-toggle="collapse" href="#{{theme-item.key}}-bib"  class="btn-bib" role="button" aria-expanded="false">Selected papers</a>
 <div class="collapse" id="{{theme-item.key}}-bib"><div class="well-abs"><div class="publications">
 {%- for y in page.tags %}
 {%- if y == theme-item.tag or y == theme-item.taga -%}

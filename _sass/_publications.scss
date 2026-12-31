@@ -8,17 +8,12 @@
  * h2.year to h3.year because the markup renders <h3 class="year">.
  ******************************************************************************/
 
-// Typography
-
-blockquote {
-  background: var(--global-bg-color);
-  border-left: 2px solid var(--global-theme-color);
-  margin: 1.5em 10px;
-  padding: 0.5em 10px;
-  font-size: 1.2rem;
-}
-
 // Publications
+//
+// (The standalone `blockquote` rule that used to sit here was removed in
+// Phase B: the rendered site contains no <blockquote>, and Bootstrap's own
+// blockquote rule already styles one if markup ever adds it.)
+
 .publications {
   margin-top: 2rem;
   h3.year {
