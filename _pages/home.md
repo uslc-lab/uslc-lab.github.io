@@ -22,19 +22,19 @@ Our vision is to develop methodologies for designing intelligent autonomous deci
     <!-- Items -->
     <div class="carousel-inner" markdown="0">
         <div class="item active">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/ECC2024_Outside.jpg" height="4" alt="Slide 1" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/ECC2024_Outside.jpg" alt="Slide 1" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/Workshop_Outside.jpg" height="4" alt="Slide 2" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/Workshop_Outside.jpg" alt="Slide 2" />
         </div> 
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/DISC_2022_USLC.jpg" height="4" alt="Slide 3" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/DISC_2022_USLC.jpg" alt="Slide 3" />
         </div>  
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/Angstrom_Outside.jpg" height="4" alt="Slide 4" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/Angstrom_Outside.jpg" alt="Slide 4" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/uppsala_photo.jpg" height="4" alt="Slide 5" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/uppsala_photo.jpg" alt="Slide 5" />
         </div>          
     </div>
   <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">

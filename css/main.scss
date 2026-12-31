@@ -26,6 +26,35 @@ figcaption {
 
 /* Top navigation bar */
 
+/* Keep the logo and lab name on one line, vertically centred like the nav links.
+   Overrides Bootstrap's `.navbar-brand > img { display:block }` and the global
+   `img` margins above, which otherwise push the name below the logo. */
+.navbar-brand {
+	display: flex;
+	align-items: center;
+	height: auto;
+	padding-top: 5px;
+	padding-bottom: 5px;
+}
+
+.navbar-brand > img {
+	display: inline-block;
+	margin-top: 0;
+	margin-bottom: 0;
+	margin-right: 10px;
+}
+
+/* Below the navbar-collapse breakpoint (768px) the full lab name overflows
+   the header and pushes the toggle off-screen; show the logo only. */
+@media (max-width: 767px) {
+	.navbar-brand .brand-text {
+		display: none;
+	}
+	.navbar-brand > img {
+		margin-right: 0;
+	}
+}
+
 
 p.byline {
 	text-align: center;
