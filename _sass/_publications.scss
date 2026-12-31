@@ -1,5 +1,11 @@
 /*******************************************************************************
  * Styles for the base elements of the theme.
+ *
+ * Cleaned up 2026-12-31 (class-usage audit, reviews/2026-12-31-class-usage.md
+ * F9/F10): removed the al-folio template rules that never match this site's
+ * markup (.equation, .caption, .citation*, .publications h1/h2, .abbr, .title,
+ * .author, html.transition*), and retargeted the year-heading rule from
+ * h2.year to h3.year because the markup renders <h3 class="year">.
  ******************************************************************************/
 
 // Typography
@@ -12,51 +18,10 @@ blockquote {
   font-size: 1.2rem;
 }
 
-// Math
-
-.equation {
-  margin-bottom: 1rem;
-  text-align: center;
-}
-
-// Caption
-
-.caption {
-  font-size: 0.875rem;
-  margin-top: 0.75rem;
-  margin-bottom: 1.5rem;
-  text-align: center;
-}
-
-
-// Citation
-
-.citation, .citation-number {
-  color: var(--global-theme-color);
-}
-
-
-
 // Publications
-.citation strong {
-   display: block;
-}
 .publications {
   margin-top: 2rem;
-  h1 {
-    color: var(--global-theme-color);
-    font-size: 2rem;
-    text-align: center;
-    margin-top: 1em;
-    margin-bottom: 1em;
-  }
-  h2 {
-    margin-bottom: 1rem;
-    span {
-      font-size: 1.5rem;
-    }
-  }
-  h2.year {
+  h3.year {
     color: var(--global-divider-color);
     border-top: 1px solid var(--global-divider-color);
     padding-top: 1rem;
@@ -71,63 +36,16 @@ blockquote {
 
     li {
       margin-bottom: 1rem;
-      .abbr {
-        height: 2rem;
-        margin-bottom: 0.5rem;
-        abbr {
-          display: inline-block;
-          background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          a {
-            color: white;
-            &:hover {
-              text-decoration: none;
-            }
-          }
-        }
-        .award {
-          color: var(--global-theme-color) !important;
-          border: 1px solid var(--global-theme-color);
-        }
-      }
-      .title {
-        font-weight: bolder;
-      }
-      .author {
-        a {
-          border-bottom: 1px dashed var(--global-theme-color);
-          &:hover {
-              border-bottom-style: solid;
-              text-decoration: none;
-          }
-        }
-        > em {
-          border-bottom: 1px solid;
-          font-style: normal;
-        }
-      }
 
-        p {
-          line-height: 1.4em;
-          margin: 10px;
-        }
-        pre {
-          font-size: 1em;
-          line-height: 1.4em;
-          padding: 10px;
-        }
-      
-
+      p {
+        line-height: 1.4em;
+        margin: 10px;
+      }
+      pre {
+        font-size: 1em;
+        line-height: 1.4em;
+        padding: 10px;
+      }
     }
   }
-}
-
-// Transitioning Themes
-html.transition,
-html.transition *,
-html.transition *:before,
-html.transition *:after {
-  transition: all 750ms !important;
-  transition-delay: 0 !important;
 }

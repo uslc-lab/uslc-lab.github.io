@@ -1,5 +1,13 @@
 /*******************************************************************************
  * Themes
+ *
+ * Cleaned up 2026-12-31 (class-usage audit, reviews/2026-12-31-class-usage.md
+ * F10): removed the .fa-sun/.fa-moon and .repo-img-light/.repo-img-dark rules
+ * and the whole html[data-theme='dark'] block — the site has no theme toggle
+ * (no JS or markup ever sets data-theme), so that CSS was inert. The :root
+ * palette below is the single source of truth for the site's colors. If a
+ * dark mode is ever added, the dark variable block can be restored from git
+ * history (commit before 2026-12-31 class-usage Phase A).
  ******************************************************************************/
 
 @use "variables" as *;
@@ -17,51 +25,4 @@
   --global-distill-app-color: #{$grey-color};
   --global-divider-color: rgba(0,0,0,.1);
   --global-card-bg-color: #{$white-color};
-
-  .fa-sun {
-    display : none;
-  }
-  .fa-moon {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
-  }
-
-  .repo-img-light {
-    display: block;
-  }
-  .repo-img-dark {
-    display: none;
-  }
-}
-
-html[data-theme='dark'] {
-  --global-bg-color: #{$grey-color-dark};
-  --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color-light};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
-
-  .fa-sun {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
-  }
-  .fa-moon {
-    display : none;
-  }
-
-  .repo-img-light {
-    display: none;
-  }
-  .repo-img-dark {
-    display: block;
-  }
 }
