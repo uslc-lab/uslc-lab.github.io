@@ -1,5 +1,7 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Support
-    url: https://github.com/mmistakes/minimal-mistakes/discussions
-    about: Please post your support questions in the Discussions section.
+  - name: Lab website
+    url: https://uslc-lab.github.io/
+    about: >
+      General questions about the lab or its website are best directed to the lab
+      through the contact details published on the website.

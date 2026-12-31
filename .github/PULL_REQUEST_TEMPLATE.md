@@ -1,31 +1,27 @@
 <!--
-  Thanks for creating a Pull Request! Before you submit, please make sure
-  you've done the following:
-
-  - Read the contributing document at https://github.com/mmistakes/minimal-mistakes#contributing
+  Pull request template for uslc-lab.github.io, the website of the Uppsala
+  Secure Learning and Control Lab (USLC). It replaces the template inherited
+  from the upstream Minimal Mistakes theme and applies to this repository only.
 -->
-
-<!--
-  Choose one of the following by uncommenting it:
--->
-
-<!-- This is a bug fix. -->
-<!-- This is an enhancement or feature. -->
-<!-- This is a documentation change. -->
 
 ## Summary
 
-<!--
-  Provide a description of what your pull request changes.
--->
+<!-- What this pull request changes, and why. -->
 
-## Context
+## Type of change
 
-<!--
-  Is this related to any GitHub issue(s)?
--->
+- [ ] Content correction (people, publications, news, openings, projects)
+- [ ] Site fix (markup, styling, links, build)
+- [ ] Infrastructure (workflows, dependencies, configuration)
 
-<!--
-  Please delete this comment if you confirm that you want to submit this Pull Request.
-  CHECK_PR_DID_NOT_CONFIRM
--->
+## Checklist
+
+- [ ] `bundle exec jekyll build` completes with no warnings.
+- [ ] Internal links on the pages touched still resolve.
+- [ ] Content about people or publications is confirmed by a lab member, if applicable.
+- [ ] No private or login information is included anywhere in the change.
+- [ ] The branch is off `main` and contains one logical change.
+
+## Related issue
+
+<!-- e.g. "Fixes #123", or "none". -->

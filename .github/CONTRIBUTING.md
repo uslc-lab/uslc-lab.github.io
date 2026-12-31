@@ -1,23 +1,51 @@
-# Contributing
+# Contributing to the USLC lab website
 
-Found a typo in the documentation or interested in [fixing a bug](https://github.com/mmistakes/minimal-mistakes/issues)? Then by all means [submit an issue](https://github.com/mmistakes/minimal-mistakes/issues/new) or [pull request](https://help.github.com/articles/using-pull-requests/). If this is your first pull request, it may be helpful to read up on the [GitHub Flow](https://guides.github.com/introduction/flow/) first.
+These guidelines apply to **this repository** (`uslc-lab.github.io`), the website of
+the Uppsala Secure Learning and Control Lab (USLC) at Uppsala University. They replace
+the contributing guide inherited from the upstream Minimal Mistakes theme: this site
+began as a fork of that theme but is maintained independently by the lab, and nothing
+in this document refers to the theme's own project.
 
-For help with using the theme or general Jekyll support questions, please use the [Jekyll Talk forums](https://talk.jekyllrb.com/).
+## What this site is
 
-Minimal Mistakes has been designed as a base for you to customize and fit your 
-site's unique needs. Please keep this in mind when requesting features and/or 
-submitting pull requests. If it's not something that most people will use, I 
-probably won't consider it. When in doubt ask.
+A static [Jekyll](https://jekyllrb.com/) site (Jekyll 4, gems pinned in `Gemfile.lock`)
+published to GitHub Pages by a GitHub Actions workflow that builds from `main`.
+Most contributions are content changes:
 
-This goes for author sidebar links and "share button" additions -- I have no 
-intention of merging in every possibly option, the essentials are there to get 
-you started :smile:.
+| Content | Lives in |
+|---|---|
+| Faculty and students | `_data/team_members.yml`, `_data/students.yml` |
+| Alumni and visitors | `_data/alumni_members.yml`, `_data/alumni_bsc.yml`, `_data/alumni_msc.yml`, `_data/alumni_visitors.yml` |
+| News items | `_data/news.yml` |
+| Projects | `_data/project.yml` and `_pages/projects.md` |
+| Publications | `_bibliography/uscl_publications.bib` |
+| Page text | `_pages/*.md` |
+| Images | `images/` |
 
-## Pull Requests
+## Reporting problems or proposing changes
 
-When submitting a pull request:
+Open an issue with one of the templates in `.github/ISSUE_TEMPLATE/`:
 
-1. Clone the repo.
-2. Create a branch off of `master` and give it a meaningful name (e.g. 
-   `my-awesome-new-feature`) and describe the feature or fix.
-3. Open a pull request on GitHub.
+- **Site problem** — a broken link, a page that renders wrongly, or a build/deploy failure.
+- **Content update or correction** — outdated member or alumni information, a missing or
+  incorrect publication, news, openings or project details.
+
+Include the URL of the affected page when you can. Questions about the lab itself are
+best directed to the lab through the contact details published on the website.
+
+## Working on a change
+
+1. Clone the repository and create a branch off `main`.
+2. Install the pinned toolchain with `bundle install` (Ruby and Bundler required).
+3. Preview locally with `bundle exec jekyll serve` (default: <http://localhost:4000>).
+4. Make sure `bundle exec jekyll build` completes with **no warnings**.
+5. Check that the internal links on pages you touched still resolve.
+6. Open a pull request against `main` and fill in the pull request template.
+
+## Pull requests
+
+- One logical change per pull request.
+- Changes to content about people, publications or projects are reviewed by a lab
+  member before merge; maintainers review every change.
+- Never include private information — personal contact details beyond what the site
+  already publishes, credentials, or internal URLs — in issues, pull requests or code.
