@@ -9,7 +9,6 @@
 # Ruby Gem
 *.gem
 .bundle
-Gemfile.lock
 **/vendor/bundle
 
 # Node.js and NPM
@@ -29,3 +28,7 @@ _asset_bundler_cache
 _site
 README_WEBMASTER.md
 uslc-lab.github.io.code-workspace
+
+# Local review / working documents
+WEBSITE-REVIEW.md
+WORK-INDEX.md

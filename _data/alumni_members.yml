@@ -1,4 +1,12 @@
 
+- name: Anh Tung Nguyen
+  photo: Tung1.jpg
+  position: Ph.D. student
+  duration: 2021 - 2026
+  ORCID:
+  info_current:
+  website: https://tnguyen649.github.io/
+
 - name: Ruslan Seifullaev
   photo: ruslan.jpg
   position: Postdoc
@@ -13,7 +21,7 @@
   duration: 2024 - 2026
   ORCID: 0000-0002-5975-5155
   info_current: Postdoc at KTH from 2026
-  website: hhttps://sites.google.com/view/jingweidong/home
+  website: https://sites.google.com/view/jingweidong/home
 
 
 - name: Alain Govaert

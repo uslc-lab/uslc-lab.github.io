@@ -59,7 +59,6 @@ Have a look at a popular science video about our research on developing secure c
 </div></div></div>
  </div>
 </div>
-</div>
 {% else %}
 <div class="col-sm-6 clearfix">
  <div class="well">
@@ -75,17 +74,17 @@ Have a look at a popular science video about our research on developing secure c
 <div class="collapse" id="{{theme-item.key}}-bib"><div class="well-abs"><div class="publications">
 {%- for y in page.tags %}
 {%- if y == theme-item.tag or y == theme-item.taga -%}
-{% bibliography -f uscl_publications -q @*[tag={{y}} || taga={{y}}]]* %}
+{% bibliography -f uscl_publications -q @*[tag={{y}} || taga={{y}}]* %}
 {% endif %}
 {% endfor %}
 </div></div></div>
  </div>
 </div>
+{% endif %}
+
 {% assign number_printed = number_printed | plus: 1 %}
 {% if even_odd == 1 %}
 </div>
-{% endif %}
-
 {% endif %}
 {% endif %}
 {% endfor %}

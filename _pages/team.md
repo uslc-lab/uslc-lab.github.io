@@ -118,8 +118,8 @@ Jump to [staff](#staff), [master and bachelor students](#master-and-bachelor-stu
   <h4>{{ member.name }}</h4>
   <i>{{ member.duration }} <br> Role: {{ member.position }}</i> 
   <br> ({{ member.info_current }}) 
-  <br> ORCID: [{{member.ORCID}}](https://orcid.org/{{member.ORCID}})
-  <br> [Website]({{member.website}})
+  {% if member.ORCID %}<br> ORCID: [{{member.ORCID}}](https://orcid.org/{{member.ORCID}}){% endif %}
+  {% if member.website %}<br> [Website]({{member.website}}){% endif %}
   <ul style="overflow: hidden">
 
   </ul>

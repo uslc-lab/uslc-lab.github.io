@@ -14,11 +14,24 @@ baseurl: ""
 url: "https://uslc-lab.github.io"
 
 include:
-  - .htaccess
   - _pages
+
+exclude:
+  - README.md
+  - bin
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - "*.code-workspace"
+  - Gemfile
+  - Gemfile.lock
+  - WEBSITE-REVIEW.md
+  - WORK-INDEX.md
 
 sass:
   sass_dir: _sass
+  # Silence deprecation warnings from the vendored Bootstrap 3 SCSS in
+  # _sass/bootstrap (loaded dependencies). The site's own Sass uses @use.
+  quiet_deps: true
 
 plugins:
   - jekyll-scholar
@@ -26,7 +39,6 @@ plugins:
 # Conversion
 markdown: kramdown
 highlighter: rouge
-lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
@@ -64,10 +76,6 @@ scholar:
 
   replace_strings: true
   join_strings: true
-
-  details_dir: bibliography
-  details_layout: bibtex.html
-  details_link: Details
 
   query: "@*"
 
