@@ -32,4 +32,10 @@ uslc-lab.github.io.code-workspace
 # Local review / working documents
 WEBSITE-REVIEW.md
 WORK-INDEX.md
+BACKLOG.md
 reviews/
+
+# Subagent working directories (local only)
+research/
+analysis/
+extracted/
