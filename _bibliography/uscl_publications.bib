@@ -347,6 +347,18 @@ pdf = {dongandteixeira_ACC2026},
 pdf = {nguyenandteixeira_TAC2026},
 }
 
+@phdthesis{Nguyen_PhD2026,
+  author       = {Anh Tung Nguyen},
+  title        = {Secure Large Networked Control Systems},
+  school       = {Uppsala University},
+  year         = {2026},
+  address      = {Uppsala, Sweden},
+  month        = oct,
+  type         = {Doctoral thesis},
+  pdf          = {nguyen_PhD2026},
+  abstract     = {Modern critical infrastructures heavily rely on large networked control systems whose sensing and communication layers are vulnerable to incidents such as cyber attacks. This thesis focuses on enhancing their security against stealthy false-data injection and spatio-temporal attacks. In the first part of the thesis, stealthy false-data injection attacks are first investigated for how they can cause significant performance degradation while remaining undetected. To alleviate the performance degradation, the thesis considers the security allocation problem: how to place limited monitoring and defense resources in a network so as to minimize the worst-case impact subject to stealthiness constraints. The problem becomes more practical when adversarial resources and information are assumed to be uncertain or incomplete. We develop optimization-based formulations that yield provably optimal allocation strategies and, under suitable control design, admit computationally efficient solutions for large networks. We then show how graph structure can be exploited to obtain interpretable design rules, including cases in which optimal monitoring decisions can be linked to centrality-based criteria in positive networks. Furthermore, we extend security allocation beyond fully rational players by modeling human-type adversary-defender interactions through cognitive security games, thereby capturing bounded rationality and strategic reasoning. In the second part of the thesis, we study the resilient state estimation problem in large networked control systems with non-periodic and asynchronously sampled measurements, in which sensors must transmit not only measurements but also sampling timestamps to the fusion center. This measurement and communication setup is well-suited to the operation of large control systems and, at the same time, leaves the system vulnerable to spatio-temporal attacks. To handle this possible vulnerability, we develop a secure estimation algorithm that (i) exactly recovers the oracle Kalman estimate in the absence of attacks and (ii) produces a secure state estimate that remains within a neighborhood of the oracle Kalman estimate in the presence of spatio-temporal attacks. Overall, the thesis provides mathematical and computational tools for designing secure monitoring and secure state estimation for large networked control systems.},
+}
+
 %%%%%%%%%%% Up: Accepted, but not published
 
 @inproceedings{Zhang_CDC2025,
@@ -514,6 +526,18 @@ arxiv = {2603.27581},
 pdf = {nguyenandteixeira_CRITIS24},
 }
 
+@phdthesis{Tosun_PhD2025,
+  author       = {Fatih Emre Tosun},
+  title        = {Sensor Attack Detection in Artificial Pancreas Systems: A Control-theoretic Approach},
+  school       = {Uppsala University},
+  year         = {2025},
+  address      = {Uppsala, Sweden},
+  month        = mar,
+  type         = {Doctoral thesis},
+  pdf          = {tosun_PhD2025},
+  abstract     = {Type 1 Diabetes (T1D) has challenged humanity for over 3,500 years, from its earliest descriptions in ancient medical texts to today’s cutting-edge biotechnological solutions. Even today, T1D remains a growing global health concern and is the second most common chronic disease among children in Sweden. Although there is no cure, significant progress has been made in treatment strategies, particularly through the development of artificial pancreas (AP) systems. An AP is a closed-loop insulin delivery system that integrates a glucose sensor, an insulin pump, and a control algorithm to mimic the glucose-regulating function of a healthy pancreas. By continuously adjusting insulin infusion based on real-time glucose measurements, AP systems reduce the burden of diabetes management and improve long-term health outcomes. However, as AP systems rely on sensor data and wireless communication, they are susceptible to cyber threats. One such threat is sensor deception attacks, where an attacker manipulates the sensor readings to mislead the insulin delivery algorithm, potentially causing excessively low or high glucose levels. Detecting such attacks is particularly challenging due to natural glucose fluctuations caused by meal intake, which can mask adversarial manipulation. The need for computationally efficient and reliable anomaly detection algorithms is paramount, particularly in wearable medical devices such as the AP. To this end, model-based anomaly detection schemes offer a mathematically rigorous and lightweight alternative, enabling timely and accurate detection of anomalies, including cyberattacks, while meeting the real-time constraints of safety-critical systems. This thesis aims to advance model-based detection methods by integrating residual generation and evaluation techniques, optimizing the trade-off between detection speed and false alarm minimization. By contributing to the development of secure AP systems, this research aims to enhance patient safety and improve the quality of life for individuals with T1D.},
+}
+
 @inproceedings{Ju2024,
 	author = {L. Ju and T. Zhang and S. Toor and A. Hellander},
 	booktitle = {IEEE Transactions on Machine Learning in Communications and Networking},
@@ -655,6 +679,18 @@ pdf = {tosunandteixeira_SAFEPROCESS2024},
 pdf = {tosunandteixeira_JPC2024},
 }
 
+@phdthesis{Anand_PhD2024,
+  author       = {Sribalaji Coimbatore Anand},
+  title        = {Risk-Based Analysis and Design of Secure Control Systems},
+  school       = {Uppsala University},
+  year         = {2024},
+  address      = {Uppsala, Sweden},
+  month        = may,
+  type         = {Doctoral thesis},
+  pdf          = {anand_PhD2024},
+  abstract     = {Networked Control Systems (NCSs) are integral to many critical infrastructures such as power grids, transportation, and production systems. The resilient operation of such NCS against cyber-attacks is essential for society, and risk management presents an effective framework for addressing these security challenges. The risk management framework encompasses two steps: risk assessment and risk mitigation. The risk assessment step aims to quantify the risk, whereas the risk mitigation step focuses on designing mitigation strategies. This thesis leverages the risk management framework to analyze and design NCSs that are resilient to cyber-attacks. In particular, this thesis aims to address the following research challenges. Firstly, we aim to assess the risk of attack scenarios that are realistic (risk assessment step). In particular, we consider adversaries and operators with different levels of knowledge about the NCS. For instance, an adversary or operator may possess complete knowledge of the system dynamics or have only partial knowledge with varying degrees of uncertainty. Hence, we describe a systematic approach to assess the risk considering the interplay between the knowledge levels of adversaries and operators. Secondly, we aim to design the NCS to minimize the risk of attacks (risk mitigation step). We explore three different strategies to minimize the risk: (a) controller/detector design, (b) security measure allocation, and (c) system architecture design. In the first strategy, we design the controller and detector gains to minimize the risk of attacks. Here, risk is characterized by the performance loss caused by stealthy attacks on the NCS. In the second strategy, we consider a distributed NCS where certain distributed devices can be secured from attacks by deploying secure sensors and actuators. Then, we aim to strategically determine the devices to secure and mitigate the risk of attacks effectively. Finally, inspired by digital watermarking, we explore the idea of introducing watermarks in NCS to detect attacks efficiently. Throughout the thesis, we provide various numerical examples to depict the efficacy of risk assessment and risk mitigation algorithms. We also provide numerous discussions and avenues for future research directions.},
+}
+
 @phdthesis{Nguyen_Lic2023,
   author       = {Anh Tung Nguyen}, 
   title        = {Security Allocation in Networked Control Systems},
@@ -669,7 +705,8 @@ pdf = {tosunandteixeira_JPC2024},
   This thesis develops a framework for evaluating and improving the security of networked control systems in the face of cyber attacks. The considered security problem involves two strategic agents, namely a malicious adversary and a defender, pursuing their specific and conflicting goals. The defender aims to efficiently allocate defense resources with the purpose of detecting malicious activities. Meanwhile, the malicious adversary simultaneously conducts cyber attacks and remains stealthy to the defender. We tackle the security problem by proposing a game-theoretic framework and characterizing its main components: the payoff function, the action space, and the available information for each agent. Especially, the payoff function is characterized based on the output-to-output gain security metric that fully explores the worst-case attack impact. Then, we investigate the properties of the game and how to efficiently compute its equilibrium. Given the combinatorial nature of the defender's actions, one important challenge is to alleviate the computational burden. To overcome this challenge, the thesis contributes several system- and graph-theoretic conditions that enable the defender to shrink the action space, efficiently allocating the defense resources. The effectiveness of the proposed framework is validated through numerical examples.},
   tag = {10005},
 	grant = {VR2021-AT},
-	granta = {SSF2020-AT}
+	granta = {SSF2020-AT},
+pdf = {nguyen_Lic2023},
 }
 
 
