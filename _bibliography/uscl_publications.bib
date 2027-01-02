@@ -719,6 +719,7 @@ pdf = {nguyen_Lic2023},
   tag = {10006},
 doi = {10.1109/tac.2024.3383795},
 pdf = {ramosandaguiar_TAC2024},
+abstract = {Average consensus protocols emerge with a central role in distributed systems and decision-making such as distributed information fusion, distributed optimization, distributed estimation, and control. A key advantage of these protocols is that agents exchange and reveal their state information only to their neighbors. Yet, it can raise privacy concerns in situations where the agents’ states contain sensitive information. In this paper, we propose a novel (noiseless) privacy preserving distributed algorithms for multi-agent systems to reach an average consensus. The main idea of the algorithms is that each agent runs a (small) network with a crafted structure and dynamics to form a network of networks (i.e., the connection between the newly created networks and their interconnections respecting the initial network connections). Together with a re-weighting of the dynamic parameters dictating the inter-agent dynamics and the initial states, we show that it is possible to ensure that the value of each node converges to the consensus value of the original network. Furthermore, we show that, under mild assumptions, it is possible to craft the dynamics such that the design can be achieved in a distributed fashion. Finally, we illustrate the proposed algorithm with examples.},
 }
 
 @article{Ramos_CSL2024,
@@ -1106,6 +1107,7 @@ abstract = {This paper addresses the issue of data injection attacks on control 
 		grant = {SSF2020-AT},
 	grantb = {VR2019-AT},
 pdf = {nahaandteixeira_ECC2021},
+abstract = {The addition of physical watermarking to the control input is a well-adopted technique to detect the data deception attacks on the cyber-physical systems. However, the addition of the watermarking increases the control cost. On the other hand, the attack might be a rare event. In this paper, we propose to reduce the control cost when the system is not under attack by adding the watermarking as and when needed depending on a posterior probability of attack. We first formulate a stochastic optimal control problem, and then solve it using dynamic programming by keeping a balance between the detection delay, false alarm rate (FAR), and the reduction in control cost. We numerically find two thresholds from the value iterations, T he and T hd , T hd is greater than T he , for the posterior probability of attack pk . If pk is greater than or equal to T he , then the watermarking signal is added for the (k+1)-th instant of time. On the other hand, if pk greater than or equal to T hd , then we declare that the system is under attack. We have provided simulation results to illustrate our approach. For the example system model considered in this paper, we have achieved a considerable reduction in the control cost during the normal operation compared to the case where watermarking is always present without sacrificing much in the detection delay.},
 }
 
 @incollection{FerrariTeixeira_Springer2021,
@@ -1143,6 +1145,7 @@ pdf = {nahaandteixeira_ECC2021},
 		grant = {SSF2020-AT},
 	grantb = {VR2019-AT},
 pdf = {teixeiraandteixeira_Springer2021},
+abstract = {In this chapter, we consider stealthy cyber- and physical attacks against control systems, where malicious adversaries aim at maximizing the impact on control performance, while simultaneously remaining undetected. As an initial goal, we develop security-related metrics to quantify the impact of stealthy attacks on the system. The key novelty of these metrics is that they jointly consider impact and detectability of attacks, unlike classical sensitivity metrics in robust control and fault detection. The final objective of this work is to use such metrics to guide the design of optimal resilient controllers and detectors against stealthy attacks, akin to the classical design of optimal robust controllers. We report preliminary investigations on the design of resilient observer-based controllers and detectors, which are supported and illustrated through numerical examples.},
 }
 
 @incollection{Ferrari_Springer2021,
@@ -1161,6 +1164,7 @@ pdf = {teixeiraandteixeira_Springer2021},
 		grant = {SSF2020-AT},
 	grantb = {VR2019-AT},
 pdf = {ferrariandteixeira_Springer2021},
+abstract = {This chapter addresses the problem of detecting stealthy data injection attacks on sensor measurements in a networked control system. A multiplicative watermarking scheme is proposed, where each sensor data is post-processed by a time-varying filter called watermark generator. At the controller’s side, the watermark is removed from each channel by another filter, called the watermark remover, thus reconstructing the original signal. The parameters of each remover are matched to those of the corresponding generator, and are supposed to be a shared secret not known by the attacker. The rationale for time-varying watermarks is to allow model-based schemes to detect otherwise stealthy attacks, by constantly introducing mismatches between the actual and the nominal dynamics used by the detector. A specific model-based diagnosis algorithm is designed to this end. Under the proposed watermarking scheme, the robustness and the detectability properties of the model-based detector are analyzed and guidelines for designing the watermarking filters are derived. Distinctive features of the proposed approach, with respect to other solutions like end-to-end encryption, are that the scheme is lightweight enough to be applied also to legacy control systems, its absence of side effects such as delays, and the possibility of utilizing a robust controller to operate the closed-loop system in the event of the transmitter and receiver losing synchronization of their watermarking filters. The results are illustrated through numerical examples.},
 }
 
 
@@ -1177,6 +1181,7 @@ pdf = {ferrariandteixeira_Springer2021},
 	copyright = {All rights reserved},
 	keywords = {communications,Computational modeling,Conferences,game-theory,Games,Linear programming,Nash equilibrium,Numerical simulation,Rayleigh channels,security},
 pdf = {arghavaniandteixeira_WCNC2021},
+abstract = {In this paper, we address the problem of covert communication under the presence of multiple wardens with a finite blocklength. The system consists of Alice, who aims to covertly transmit to Bob with the help of a jammer. The system also consists of a Fusion Center (FC), which combines all the wardens’ information and decides on the presence or absence of Alice. Both Alice and jammer vary their signal power randomly to confuse the FC. In contrast, the FC randomly changes its threshold to confuse Alice. The main focus of the paper is to study the impact of employing multiple wardens on the trade-off between the probability of error at the FC and the outage probability at Bob. Hence, we formulate the probability of error and the outage probability under the assumption that the channels from Alice and jammer to Bob are subject to Rayleigh fading, while we assume that the channels from Alice and jammer to the wardens are not subject to fading. Then, we utilize a two-player zero-sum game approach to model the interaction between joint Alice and jammer as one player and the FC as the second player. We derive the pay-off function that can be efficiently computed using linear programming to find the optimal distributions of transmitting and jamming powers as well as thresholds used by the FC. The benefit of using a cooperative jammer is shown by means of analytical results and numerical simulations to neutralize the advantage of using multiple wardens at the FC.},
 }
 
 @inproceedings{javed_CBDC2021,
@@ -1187,6 +1192,7 @@ pdf = {arghavaniandteixeira_WCNC2021},
 	doi = {10.1145/3481646.3481661},
 	pdf = {javedandtoor_CBDC2021},
   astract = {Container is a lightweight virtualization technology which packages an application, its dependencies and an operating system (OS) to run as an isolated unit. However, the pressing concern with the use of containers is its susceptibility to security attacks. Consequently, a number of container scanning tools are available for detecting container security vulnerabilities. Therefore, in this experience report, we investigate the quality of existing container scanning tools by considering two metrics that reflect coverage and accuracy. We analyze popular public container images hosted on DockerHub using different container scanning tools (i.e., Clair, Anchore, and Microscanner). Our findings show that existing container scanning tools do not detect application package vulnerabilities. Furthermore, we find that existing tools do not have high accuracy.},
+abstract = {Container is a lightweight virtualization technology which packages an application, its dependencies and an operating system (OS) to run as an isolated unit. However, the pressing concern with the use of containers is its susceptibility to security attacks. Consequently, a number of container scanning tools are available for detecting container security vulnerabilities. Therefore, in this experience report, we investigate the quality of existing container scanning tools by considering two metrics that reflect coverage and accuracy. We analyze popular public container images hosted on DockerHub using different container scanning tools (i.e., Clair, Anchore, and Microscanner). Our findings show that existing container scanning tools do not detect application package vulnerabilities. Furthermore, we find that existing tools do not have high accuracy.},
 }
 
 @article{Rostampour_TAC2020,
@@ -1201,6 +1207,7 @@ doi={10.1109/TAC.2020.3040251},
 	grant = {SSF2020-AT},
 	grantb = {VR2019-AT},
 pdf = {rostampourandteixeira_TAC2020},
+abstract = {In this article two limitations in current distributed model based approaches for anomaly detection in large-scale uncertain nonlinear systems are addressed. The first limitation regards the high conservativeness of deterministic detection thresholds, against which a novel family of set-based thresholds is proposed. Such set-based thresholds are defined in a way to guarantee robustness in a user-defined probabilistic sense, rather than a deterministic sense. They are obtained by solving a chance-constrained optimization problem, thanks to a randomization technique based on the Scenario Approach. The second limitation regards the requirement, in distributed anomaly detection architectures, for different parties to regularly communicate local measurements. In settings where these parties want to preserve their privacy, communication may be undesirable. In order to preserve privacy and still allow for distributed detection to be implemented, a novel privacy-preserving mechanism is proposed and a so-called privatized communication protocol is introduced. Theoretical guarantees on the achievable level of privacy, along with a characterization of the robustness properties of the proposed distributed threshold set design, taking into account the privatized communication scheme, are provided. Finally, simulation studies are included to illustrate our theoretical developments.},
 }
 
 
@@ -1217,6 +1224,7 @@ year = {2020},
 	grantb = {VR2019-AT},
 doi = {10.1109/tac.2020.3013850},
 pdf = {ferrariandteixeira_TAC2020},
+abstract = {This paper addresses the detection of stealthy attacks on sensor measurements. Inspired in authentication schemes with weak cryptographic guarantees, we propose a watermarking approach to validate the data and its source. In particular, we propose a multiplicative scheme, where the sensor outputs are watermarked by a bank of filters, then transmitted through the possibly unsecured communication network. The original measurement data is finally reconstructed by a watermark remover. To allow the detection of replay attacks, the watermarking filters are devised as hybrid switching systems, whose parameters are assumed to be unknown to the adversary. Design rules are provided, guaranteeing that the nominal closed-loop performance is not deteriorated by the watermarking scheme and ensuring robust stability with mismatched filter parameters. Moreover, we design a switching protocol with no communication overhead to allow the watermarking filters to synchronously update their parameters. The detectability properties of cyberattacks are analyzed, and the results are illustrated through numerical examples for replay and data injection attacks.},
 }
 
 
@@ -1247,6 +1255,7 @@ year = {2019},
 	grantb = {VR2019-AT},
 doi = {10.1109/lcsys.2019.2919426},
 pdf = {knornandteixeira_CSL2019},
+abstract = {We consider the problem of control and remote state estimation with battery constraints and energy harvesting at the sensor (transmitter) under DoS/jamming attacks. We derive the optimal non-causal energy allocation policy that depends on current properties of the channel and on future energy usage. The performance of this policy is analyzed under jamming attacks on the wireless channel, in which the assumed and the true channel gains differ, and we show that the resulting control cost is not monotonic with respect to the assumed channel gain used in the transmission policy. Additionally, we show that, in case there exists a stabilizing policy, then the optimal causal policy ensures stability of the estimation process. The results were illustrated for non-causal and causal energy allocation policies under different jamming attacks.},
 }
 
 
@@ -1261,6 +1270,7 @@ year = {2020},
 grantb = {VR2019-AT},
 doi = {10.1016/j.ifacol.2020.12.1291},
 pdf = {anandandteixeira_2020},
+abstract = {This paper addresses the issue of data injection attacks on actuators in control systems. Considering attacks that aim at maximizing impact while remaining undetected, the paper revisits the recently proposed output-to-output gain, which is compared to classical sensitivity metrics such as H∞ and H-. In its original formulation, the output-to-output gain is unbounded for strictly proper systems. This limitation is further investigated and addressed by modifying the performance output of the system and ensuring that the system from attack signal to performance output is also strictly proper. With this system description, and by using the theory of dissipative systems, a Bi-linear Matrix Inequality (BMI) is formulated for system design. Using this BMI, a design algorithm is proposed based on the heuristic of alternating minimization. Through numerical simulations of the proposed algorithm, it is found that the output-to-output gain presents advantages over the other metrics: the effect of the attack is reduced in the performance output and increased in the detection output in a relatively large spectrum of frequencies.},
 }
 
 
@@ -1272,6 +1282,7 @@ title = {Privacy-preserving Continuous Tumour Relapse Monitoring Using In-body R
 year = {2020},
 doi = {10.1109/spw50608.2020.00030},
 pdf = {hylamiaandteixeira_2020},
+abstract = {Early detection and treatment of cancerous tumours significantly improve the lives of cancer patients, as well as increase their chance of surviving and reduce treatment cost. A novel study has utilised the human adipose (fat) tissue as a propagation channel for radio frequency communication within the human body. A notable application of this technology is the continuous monitoring of the growth of perturbants, such as tumours, in the channel. This paper addresses the privacy issues associated with the deployment of this monitoring technology. Our work departs from previous studies in that we consider the privacy of the sensing process itself, rather than the privacy of sensed data. We study the information leakage associated with the deployment of this technology and propose and evaluate a set of privacy-enhancing techniques that reduces information leakage. Finally, we propose and evaluate an approach that combines these techniques and, thereby, protects patient’s privacy.},
 }
 
 
@@ -1284,6 +1295,7 @@ year = {2019},
 	grant = {VR2019-AT},
 doi = {10.1109/cdc40024.2019.9029171},
 pdf = {teixeiraandteixeira_CDC2019},
+abstract = {In this paper, we consider stealthy data injection attacks against control systems, and develop security sensitivity metrics to quantify their impact on the system. The final objective of this work is to use such metrics as objective functions in the design of optimal resilient controllers against stealthy attacks, akin to the classical design of optimal H∞ robust controllers. As a first metric, the recently proposed ℓ2 output to output gain is first examined, and fundamental limitations of this gain for systems with strictly proper dynamics are uncovered and characterized. To circumvent such limitations, a new security sensitivity metric is proposed, namely the truncated ℓ2 gain. Necessary and sufficient conditions for this gain to be finite are derived, which we show can cope with strictly proper systems. Finally, we report preliminary investigations on the design of optimal resilient controllers, which are supported and illustrated through numerical examples.},
 }
 
 @inproceedings{Chong_ECC2019,
@@ -1295,6 +1307,7 @@ year = {2019},
 	grant = {VR2019-AT},
 doi = {10.23919/ecc.2019.8795652},
 pdf = {chongandteixeira_ECC2019},
+abstract = {This tutorial provides a high-level introduction to novel control-theoretic approaches for the security and privacy of cyber-physical systems (CPS). It takes a risk-based approach to the problem and develops a model framework that allows us to introduce and relate many of the recent contributions to the area. In particular, we explore the concept of risk in the context of CPS under cyber-attacks, paying special attention to the characterization of attack scenarios and to the interpretation of impact and likelihood for CPS. The risk management framework is then used to give an overview of and map different contributions in the area to three core parts of the framework: attack scenario description, quantification of impact and likelihood, and mitigation strategies. The overview is by no means complete, but it illustrates the breadth of the problems considered and the control-theoretic solutions proposed so far.},
 }
 
 
@@ -1307,6 +1320,7 @@ year = {2019},
 	grant = {VR2019-AT},
 doi = {10.23919/ecc.2019.8796027},
 pdf = {teixeiraandteixeira_ECC2019},
+abstract = {This paper studies data injection attacks on disturbance measurements, which are forwarded to a feedforward controller. Fundamental limitations to the detectability of such attacks are examined, from which a class of stealthy attacks are characterized in terms of the zero dynamics of the plant and disturbance models. The impact of such attacks to the plant output and state estimates is also examined, in both cases of perfect and imperfect disturbance rejection by the feedforward controller. The analysis shows that, under perfect rejection, the impact of stealthy attacks on the plant output is exponentially decaying, while an exponentially increasing bias is induced on the state estimation error. The results are illustrated through numerical examples.},
 }
 
 
@@ -1318,6 +1332,7 @@ title = {On the Confidentiality of Linear Anomaly Detector States},
 year = {2019},
 doi = {10.23919/acc.2019.8814731},
 pdf = {umsonstandteixeira_ACC2019},
+abstract = {A malicious attacker with access to the sensor channel in a feedback control system can severely affect the physical system under control, while simultaneously being hard to detect. A properly designed anomaly detector can restrict the impact of such attacks, however. Anomaly detectors with an internal state (stateful detectors) have gained popularity because they seem to be able to mitigate these attacks more than detectors without a state (stateless detectors). In the analysis of attacks against control systems with anomaly detectors, it has been assumed that the attacker has access to the detector’s internal state, or designs its attack such that it is not detected regardless of the detector’s state. In this paper, we show how an attacker can realize the first case by breaking the confidentiality of a stateful detector state evolving with linear dynamics, while remaining undetected and imitating the statistics of the detector under nominal conditions. The realization of the attack is posed in a convex optimization framework using the notion of Kullback-Leibler divergence. Further, the attack is designed such that the maximum mean estimation error of the Kalman filter is maximized at each time step by exploiting dual norms. A numerical example is given to illustrate the results.},
 }
 
 
@@ -1358,6 +1373,7 @@ title = {Detection of Sensor Data Injection Attacks with Multiplicative Watermar
 year = {2018},
 doi = {10.23919/ecc.2018.8550114},
 pdf = {teixeiraandteixeira_2018},
+abstract = {In this paper, the problem of detecting stealthy false-data injection attacks on the measurements is considered. We propose a multiplicative watermarking scheme, where each sensor’s output is individually fed to a SISO watermark generator whose parameters are supposed to be unknown to the adversary. Under such a scenario, the detectability properties of the attack are analyzed and guidelines for designing the watermarking filters are derived. Fundamental limitations to the case of single-output systems are also uncovered, for which an alternative approach is proposed. The results are illustrated through numerical examples.},
 }
 @article{Rostampour2018,
 abstract = {Distributed fault diagnosis has been proposed as an effective technique for monitoring large scale, nonlinear and uncertain systems. It is based on the decomposition of the large scale system into a number of interconnected subsystems, each one monitored by a dedicated Local Fault Detector (LFD). Neighboring LFDs, in order to successfully account for subsystems interconnection, are thus required to communicate with each other some of the measurements from their subsystems. Anyway, such communication may expose private information of a given subsystem, such as its local input. To avoid this problem, we propose here to use differential privacy to pre-process data before transmission.},
@@ -1699,6 +1715,7 @@ title = {Distributed Fault Detection and Isolation Resilient to Network Model Un
 volume = {44},
 year = {2014},
 pdf = {teixeiraandteixeira_Cyb2014},
+abstract = {The ability to maintain state awareness in the face of unexpected and unmodeled errors and threats is a defining feature of a resilient control system. Therefore, in this paper, we study the problem of distributed fault detection and isolation (FDI) in large networked systems with uncertain system models. The linear networked system is composed of interconnected subsystems and may be represented as a graph. The subsystems are represented by nodes, while the edges correspond to the interconnections between subsystems. Considering faults that may occur on the interconnections and subsystems, as our first contribution, we propose a distributed scheme to jointly detect and isolate faults occurring in nodes and edges of the system. As our second contribution, we analyze the behavior of the proposed scheme under model uncertainties caused by the addition or removal of edges. Additionally, we propose a novel distributed FDI scheme based on local models and measurements that is resilient to changes outside of the local subsystem and achieves FDI. Our third contribution addresses the complexity reduction of the distributed FDI method, by characterizing the minimum amount of model information and measurements needed to achieve FDI and by reducing the number of monitoring nodes. The proposed methods can be fused to design a scalable and resilient distributed FDI architecture that achieves local FDI despite unknown changes outside the local subsystem. The proposed approach is illustrated by numerical experiments on the IEEE 118-bus power network benchmark.},
 }
 @inproceedings{Farokhi_ACC2014,
 address = {Portland, OR, USA},
@@ -1710,6 +1727,7 @@ pages = {2267--2272},
 title = {Gaussian cheap talk game with quadratic cost functions: When herding between strategic senders is a virtue},
 year = {2014},
 pdf = {farokhiandteixeira_ACC2014},
+abstract = {We consider a Gaussian cheap talk game with quadratic cost functions. The cost function of the receiver is equal to the estimation error variance, however, the cost function of each senders contains an extra term which is captured by its private information. Following the cheap talk literature, we model this problem as a game with asymmetric information. We start by the single sender case in which the receiver also has access to a noisy but honest side information in addition to the message transmitted by a strategic sender. We generalize this setup to multiple sender case. For the multiple sender case, we observe that if the senders are not herding (i.e., copying each other policies), the quality of the receiver’s estimation degrades rapidly as the number of senders increases.},
 }
 @inproceedings{Teixeira_ACC2014,
 address = {Portland, OR, USA},
@@ -1721,6 +1739,7 @@ pages = {4372--4378},
 title = {Security of smart distribution grids: Data integrity attacks on integrated volt/{VAR} control and countermeasures},
 year = {2014},
 pdf = {teixeiraandteixeira_ACC2014},
+abstract = {We examine the feasibility of an attack on the measurements that will be used by integrated volt-var control (VVC) in future smart power distribution systems. The analysis is performed under a variety of assumptions of adversary capability regarding knowledge of details of the VVC algorithm used, system topology, access to actual measurements, and ability to corrupt measurements. The adversary also faces an optimization problem, which is to maximize adverse impact while remaining stealthy. This is achieved by first identifying sets of measurements that can be jointly but stealthily corrupted. Then, the maximal impact of such data corruption is computed for the case where the operator is unaware of the attack and directly applies the configuration from the integrated VVC. Furthermore, since the attacker is constrained to remaining stealthy, we consider a game-theoretic framework where the operator chooses settings to maximize observability and constrain the adversary action space.},
 }
 @inproceedings{teixeirarecon13,
 address = {Koblenz, Germany},
@@ -1731,6 +1750,7 @@ title = {Distributed actuator reconfiguration in networked control systems},
 year = {2013},
 doi = {10.3182/20130925-2-de-4044.00035},
 pdf = {teixeiraandteixeira_2013},
+abstract = {In this paper, we address the problem of distributed reconfiguration of first-order networked control systems under actuator faults. In particular, we consider the scenario where a network of actuators cooperates in order to recover from actuator faults. Such recovery is performed through a reconfiguration which minimizes the performance loss due to actuator faults, while guaranteing that the same state trajectory is obtained. The design of the distributed reconfiguration scheme is proposed and evaluated in numerical examples.},
 }
 
 @incollection{Teixeira_Springer2013,
@@ -1745,6 +1765,7 @@ title = {Quantifying Cyber-Security for Networked Control Systems},
 year = {2013},
 doi = {10.1007/978-3-319-01159-2_7},
 pdf = {teixeiraandteixeira_Springer2013},
+abstract = {In this paper we consider a typical architecture for a networked control system under false-data injection attacks. Under a previously proposed adversary modeling framework, various formulations for quantifying cyber-security of control systems are proposed and formulated as constrained optimization problems. These formulations capture trade-offs in terms of attack impact on the control performance, attack detectability, and adversarial resources. The formulations are then discussed and related to system theoretic concepts, followed by numerical examples illustrating the various trade-offs for a quadruple-tank process.},
 }
 @article{Shames_NM2012,
 abstract = {Misbehaviors among the agents in a network might be intentional or unintentional, they might cause a system-wide failure or they might improve the performance or even enable us to achieve an objective. In this article we consider examples of these possible scenarios. First, we argue the necessity of monitoring the agents in a network to detect if they are misbehaving or not and outline a distributed method in which each agent monitors its neighbors for any sign of misbehavior. Later, we focus on solving the problem of distributed leader selection via forcing the agents to temporarily misbehave, and introduce an algorithm that enables the agents in a network to select their leader without any interference from the outside of the network. {\textcopyright} 2012 IEEE.},
@@ -1781,6 +1802,7 @@ pages = {1--2},
 title = {Cyber-security of SCADA systems},
 year = {2012},
 pdf = {anderssonandteixeira_2012},
+abstract = {After a general introduction of the VIKING EU FP7 project two specific cyber-attack mechanisms, which have been analyzed in the VIKING project, will be discussed in more detail. Firstly an attack and its consequences on the Automatic Generation Control (AGC) in a power system are investigated, and secondly the cyber security of State Estimators in SCADA systems is scrutinized. In this presentation attacks and their consequences on the Automatic Generation Control (AGC) in a power system are investigated, and the cyber security of State Estimators in SCADA systems is scrutinized. These presented results are all from the VIKING project.},
 }
 @inproceedings{kn:Shames2012_ACC,
 address = {Montreal, Canada},
@@ -1791,6 +1813,7 @@ title = {Distributed Fault Detection and Isolation with Imprecise Network Models
 year = {2012},
 doi = {10.1109/acc.2012.6315351},
 pdf = {shamesandteixeira_ACC},
+abstract = {In this paper we consider the problem of Distributed Fault Detection and Isolation (D-FDI) in large networked systems with imprecise models. Taking a previously proposed D-FDI scheme for a given initial network model, we analyze its performance under small changes in the network graph, namely the addition or removal of edges. Under some assumptions, it is shown that for this kind of perturbations there exist suitable thresholds for which fault detection and isolation is achieved. As our second contribution, we propose solutions to accomplish D-FDI with considerably lower computational burden, while handling imprecise network models. Numerical experiments demonstrating the effectiveness of the proposed solution are presented, taking the IEEE 118 bus power network as an example.},
 }
 @article{Shames_SPL2012,
 author = {Shames, I and Teixeira, A M H and Sandberg, H and Johansson, K H},
@@ -1803,6 +1826,7 @@ title = {Fault Detection and Mitigation in Kirchhoff Networks},
 volume = {19},
 year = {2012},
 pdf = {shamesandteixeira_SPL2012},
+abstract = {In this paper we study the problem of fault detection and mitigation in networks where the measurements satisfy Kirchhoff’s voltage law. First, we characterise the class of faults appearing as an additive fault vector (injected by a malicious adversary or due to equipment failures) that can be detected by taking into account the topology of the network. Second, we consider the problem of estimating the fault vector via tools from compressive sensing. Moreover, we comment on the applicability of the developed methods to the case where the measurements satisfy Kirchhoff’s current law. The proposed methods are validated via numerical examples with application to time synchronization networks.},
 }
 
 @inproceedings{kn:Teixeira_ACC2012,
@@ -1813,6 +1837,7 @@ title = {Optimal power flow: closing the loop over corrupted data},
 year = {2012},
 doi = {10.1109/acc.2012.6315557},
 pdf = {teixeiraandteixeira_ACC2012},
+abstract = {Recently the power system state estimator was shown to be vulnerable to malicious deception attacks on the measurements, resulting in biased estimates. In this work we analyze the behavior of the Optimal Power Flow (OPF) algorithm in the presence of such maliciously biased estimates and the resulting consequences to the system operator. In particular, we characterize the set of attacks that may lead the operator to apply the erroneous OPF recommendation. Such characterization is used to improve a previously proposed security index by also considering the attack impact, which may be used for allocation and prioritization of protective measures. Additionally, we propose an analytical expression for the optimal solution of a simplified OPF problem with corrupted measurements. A small analytical example is discussed to illustrate and motivate our contributions.},
 }
 @inproceedings{Teixeira_Allerton2012,
 abstract = {In this paper the problem of revealing stealthy data-injection attacks on control systems is addressed. In particular we consider the scenario where the attacker performs zero-dynamics attacks on the system. First, we characterize and analyze the stealthiness properties of these attacks for linear time-invariant systems. Then we tackle the problem of detecting such attacks by modifying the system's structure. Our results provide necessary and sufficient conditions that the modifications should satisfy in order to detect the zero-dynamics attacks. The results and proposed detection methods are illustrated through numerical examples. {\textcopyright} 2012 IEEE.},
@@ -1872,6 +1897,7 @@ month = apr,
 title = {Distributed Fault Detection for Interconnected Second-Order Systems with Applications to Power Networks},
 year = {2010},
 pdf = {shamesandteixeira_SCS10},
+abstract = {Observers for distributed fault detection of interconnected second-order linear time invariant systems is studied. Particularly, networked systems under consensus protocols are considered and it is proved that for these systems one can construct a bank of so-called unknown input observers, and use their output to detect and isolate possible faults in the network. The application of this family of fault detectors to power networks is presented.},
 }
 
 @inproceedings{Teixeira_ACC2010,
@@ -1885,6 +1911,7 @@ pages = {3690--3696},
 title = {Networked control systems under cyber attacks with applications to power networks},
 year = {2010},
 pdf = {teixeiraandteixeira_ACC2010},
+abstract = {Networked control systems under certain cyber attacks are analyzed. The communication network of these control systems make them vulnerable to attacks from malicious outsiders. Our work deals with two types of attacks: attacks on the network nodes and attacks on the communication between the nodes. We propose a distributed scheme to detect and isolate the attacks using observers. Furthermore, we discuss how to reduce the number of observer nodes while maintaining the coverage of the entire network. The results are applied to two classes of networked control systems: a network running the consensus protocol and a power network defined by the linearized swing equation. Sufficient conditions for the existence of the proposed attack detection scheme are provided for the first class of systems. For the second class, we provide a necessary condition for the existence of the proposed detection scheme.},
 }
 @inproceedings{kn:Sandberg10,
 address = {Stockholm, Sweden},
@@ -1894,6 +1921,7 @@ month = apr,
 title = {On security indices for state estimators in power networks},
 year = {2010},
 pdf = {sandbergandteixeira_2010},
+abstract = {In this paper, we study stealthy false-data attacks against state estimators in power networks. The focus is on applications in SCADA (Supervisory Control and Data Acquisition) systems where measurement data is corrupted by a malicious attacker. We introduce two security indices for the state estimators. The indices quantify the least effort needed to achieve attack goals while avoiding bad-data alarms in the power network control center (stealthy attacks). The indices depend on the physical topology of the power network and the available measurements, and can help the system operator to identify sparse data manipulation patterns. This information can be used to strengthen the security by allocating encryption devices, for example. The analysis is also complemented with a convex optimization framework that can be used to evaluate more complex attacks taking model deviations and multiple attack goals into account. The security indices are finally computed in an example. It is seen that a large measurement redundancy forces the attacker to use large magnitudes in the data manipulation pattern, but that the pattern still can be relatively sparse.},
 }
 
 
@@ -1909,6 +1937,7 @@ pdf = {sandbergandteixeira_2010},
   address      = {Stockholm, Sweden},
   month        = nov,
 pdf = {teixeiraandteixeira_PhD2014},
+abstract = {Resilience is the ability to maintain acceptable levels of operation in the presence of abnormal conditions. It is an essential property in industrial control systems, which are the backbone of several critical infrastructures. The trend towards using pervasive information technology systems, such as the Internet, results in control systems becoming increasingly vulnerable to cyber threats. Traditional cyber security does not consider the interdependencies between the physical components and the cyber systems. On the other hand, control-theoretic approaches typically deal with independent disturbances and faults, thus they are not tailored to handle cyber threats. Theory and tools to analyze and build control system resilience are, therefore, lacking and in need to be developed. This thesis contributes towards a framework for analyzing and building resilient control systems. First, a conceptual model for networked control systems with malicious adversaries is introduced. In this model, the adversary aims at disrupting the system behavior while remaining undetected by an anomaly detector. The adversary is constrained in terms of the available model knowledge, disclosure resources, and disruption capabilities. These resources may correspond to the anomaly detector’s algorithm, sniffers of private data, and spoofers of control commands, respectively. Second, we address security and resilience under the perspective of risk management, where the notion of risk is defined in terms of a threat’s scenario, impact, and likelihood. Quantitative tools to analyze risk are proposed. They take into account both the likelihood and impact of threats. Attack scenarios with high impact are identified using the proposed tools, e.g., zero-dynamics attacks are analyzed in detail. The problem of revealing attacks is also addressed. Their stealthiness is characterized, and how to detect them by modifying the system’s structure is also described. As our third contribution, we propose distributed fault detection and isolation schemes to detect physical and cyber threats on interconnected second-order linear systems. A distributed scheme based on unknown input observers is designed to jointly detect and isolate threats that may occur on the network edges or nodes. Additionally, we propose a distributed scheme based on local models and measurements that is resilient to changes outside the local subsystem. The complexity of the proposed methods is decreased by reducing the number of monitoring nodes and by characterizing the minimum amount of model information and measurements needed to achieve fault detection and isolation. Finally, we tackle the problem of distributed reconfiguration under sensor and actuator faults. In particular, we consider a control system with redundant sensors and actuators cooperating to recover from the removal of individual nodes. The proposed scheme minimizes a quadratic cost while satisfying a model-matching condition, which maintains the nominal closed-loop behavior after faults. Stability of the closed-loop system under the proposed scheme is analyzed.},
 }
 
 
